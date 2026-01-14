@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "28191380072",
+    "project_id": "club-connect-bpa",
+    "storage_bucket": "club-connect-bpa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:28191380072:android:1a89090143435548dfe1dd",
+        "android_client_info": {
+          "package_name": "com.example.bpa_2026_event_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2vHKS86L0zzSkon-lvMkwKS4n2jXyj0o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
